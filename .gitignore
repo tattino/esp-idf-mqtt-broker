@@ -1,0 +1,9 @@
+# ESP-IDF build output
+/build/
+
+# Generated project configuration (created by `idf.py set-target esp32`)
+/sdkconfig
+/sdkconfig.old
+
+# Third-party components fetched by .cursor/install.sh (e.g. Mongoose)
+/components/
