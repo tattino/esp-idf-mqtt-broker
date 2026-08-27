@@ -1,0 +1,7 @@
+{
+  "name": "esp-idf-mqtt-broker",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "install": "bash .cursor/install.sh"
+}
